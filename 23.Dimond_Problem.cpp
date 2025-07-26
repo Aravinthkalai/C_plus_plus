@@ -8,7 +8,7 @@
 // /*
 // class B and C having the property of A
 // and Class d having the properthy of B and C
-// if we try to access A , it will be confusing 
+// if we try to access A using class D , it will be confusing 
 // whether I have to access A through B or C
 // */
 // class A
@@ -63,7 +63,7 @@
 // using namespace std;
 // /*
 // To solve ambiguous error we have to use 
-// virtual keyword to solve it, the virtual 
+// virtual keyword, the virtual 
 // keyword will not allocate memory it will 
 // allocate memory only one time 
 // */

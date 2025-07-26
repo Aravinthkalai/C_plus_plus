@@ -1,4 +1,15 @@
-/*STL array in c++*/
+/*STL array in c++
+Data structures are used to store and organize data. An array is an example of a data structure, 
+which allows multiple elements to be stored in a single variable.
+
+C++ STL, which stands for The Standard Template Library.
+
+STL is a library that consist of different data structures and algorithms to 
+effectively store and manipulate data.
+
+The most commonly used C++ STL containers: vector, list, stack, queue, deque, set, and map.
+
+*/
 #include<iostream>
 #include<array>
 using namespace std;

@@ -46,5 +46,6 @@ int main() {
     return 0; 
 }
 /*Output
+real 2 imag 5
 5+7i
 */

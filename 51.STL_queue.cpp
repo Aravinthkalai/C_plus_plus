@@ -21,7 +21,7 @@ int main()
     s.push("Java");
     s.push("python"); 
     print(s);
-    cout<<"Queues Empty or not : "<<s.empty()<<endl;
+    cout<<"Queues Empty or not : "<<s.empty()<<endl;               
     cout<<"Queues First element : "<<s.front()<<endl;
     cout<<"Queues Last element : "<<s.back()<<endl;
     s.pop();
@@ -30,5 +30,9 @@ int main()
     return 0;
 }
 /*Output
-
+ C C++ Java python
+Queues Empty or not : 0
+Queues First element : C
+Queues Last element : python
+Queues First element : C++
 */

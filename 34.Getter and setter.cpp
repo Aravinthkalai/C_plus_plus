@@ -46,3 +46,8 @@ int main()
 
     return 0;
 }
+/*Output
+Name : Aravinth
+Age : 28
+Kalai
+*/

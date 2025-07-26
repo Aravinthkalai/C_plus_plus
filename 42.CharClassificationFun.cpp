@@ -1,11 +1,18 @@
 /*Character Classification Function
+A Character Classification Function in C++ is a function that checks the type or category of a character — such as whether 
+it is a letter, digit, whitespace, or special symbol.
 
-isalnum
-isalpha
-isdigit
-islower
-isupper
-isspace
+These functions are typically used to analyze, validate, or filter input characters in text processing.
+
+isalpha(c)	Checks if c is an alphabetic letter (A-Z or a-z)
+isdigit(c)	Checks if c is a digit (0-9)
+islower(c)	Checks if c is a lowercase letter
+isupper(c)	Checks if c is an uppercase letter
+isspace(c)	Checks if c is whitespace (space, tab, etc.)
+isalnum(c)	Checks if c is alphanumeric (letter or digit)
+ispunct(c)	Checks if c is a punctuation character
+isprint(c)	Checks if c is printable (including space)
+isgraph(c)	Checks if c is printable except space
 */
 #include<iostream>
 #include<cctype>

@@ -42,5 +42,7 @@ int main()
 
 /*
 Output:
-
+Enter the value of x :
+10
+X : 10
 */

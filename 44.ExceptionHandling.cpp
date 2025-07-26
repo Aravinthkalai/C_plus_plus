@@ -1,10 +1,20 @@
-// /*Exception handling
+ /*Exception handling
+Exception handling in C++ is a mechanism that allows us to detect and handle 
+runtime errors (exceptions) in a clean and controlled way, preventing our program 
+from crashing unexpectedly.
 
-// */
+C++ uses three key keywords:
+
+try — block that contains code that may throw an exception
+
+throw — used to signal (throw) an exception
+
+catch — block that handles the exception
+
+*/
 // #include<iostream>
 
 // using namespace std;
-
 
 // int main()
 // {

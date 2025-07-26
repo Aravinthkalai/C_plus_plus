@@ -13,7 +13,6 @@ int main()
     cout<<"capacity : "<<a.capacity()<<endl;
     a.push_back(30);
     cout<<"capacity : "<<a.capacity()<<endl;
-    a.push_back(40);
     cout<<"Size : "<<a.size()<<endl;
     cout<<"Vector First Element : "<<a.front()<<endl;
     cout<<"Vector Last Element : "<<a.back()<<endl;
@@ -26,10 +25,10 @@ int main()
     a.clear();
     cout<<"After clear size : "<<a.size()<<endl;
     /*clears only element not a memory space so 
-    we will get 4*/
+    we will get 3*/
     cout<<"After capacity : "<<a.capacity()<<endl;
     /*b vector with  index, all contains value as 10*/
-    vector<int>b(5,10);
+    vector<int>b(3,10);
     cout<<"B : ";
     for(int x:b){cout<<" "<<x;}
     /*passing vector b to c vector so c vector
@@ -42,7 +41,7 @@ int main()
     {
         cout<<*i<<" ";
     }
-    vector<int>d(5,20);
+    vector<int>d(3,20);
     cout<<endl<<"before swap C : "<<endl;
     for(int x:c){cout<<" "<<x;}
     cout<<endl;
