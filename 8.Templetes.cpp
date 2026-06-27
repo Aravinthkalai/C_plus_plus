@@ -1,57 +1,57 @@
-// /*Example 1 : Templates
-// #include<iostream>
-// using namespace std; 
-// void swap(int &a, int &b)
-// { 
-//     int temp;
-//     temp = a;
-//     a = b;
-//     b = temp;
-// }
-// int main()
-// {
-//     int a=10, b=20;
-//     cout<<"Before swap A: "<<a<<" B : "<<b<<endl;
-//     swap(a,b);
-//     cout<<"After swap A: "<<a<<" B : "<<b<<endl;
-// }
-// /*
-// Output:
-// Before swap A: 10 B : 20
-// After swap A: 20 B : 10
-// */
+#if 0
+/*Example 1 : Templates*/
+#include<iostream>
+using namespace std; 
+void swap(int &a, int &b)
+{ 
+    int temp;
+    temp = a;
+    a = b;
+    b = temp;
+}
+int main()
+{
+    int a=10, b=20;
+    cout<<"Before swap A: "<<a<<" B : "<<b<<endl;
+    swap(a,b);
+    cout<<"After swap A: "<<a<<" B : "<<b<<endl;
+}
+/*
+Output:
+Before swap A: 10 B : 20
+After swap A: 20 B : 10
+*/
 
-// /*Example 2*/
-// #include<iostream>
-// using namespace std; 
-// void swap(char &a, char &b)
-// { 
-//     char temp;
-//     temp = a;
-//     a = b;
-//     b = temp;
-// }
-// int main()
-// {
-//     char a='K', b='L';
-//     cout<<"Before swap A: "<<a<<" B : "<<b<<endl;
-//     swap(a,b);
-//     cout<<"After swap A: "<<a<<" B : "<<b<<endl;
-// }
-// /*
-// Output:
-// Before swap A: K B : L
-// After swap A: L B : K
-// */
-
+/*Example 2*/
+#include<iostream>
+using namespace std; 
+void swap(char &a, char &b)
+{ 
+    char temp;
+    temp = a;
+    a = b;
+    b = temp;
+}
+int main()
+{
+    char a='K', b='L';
+    cout<<"Before swap A: "<<a<<" B : "<<b<<endl;
+    swap(a,b);
+    cout<<"After swap A: "<<a<<" B : "<<b<<endl;
+}
+/*
+Output:
+Before swap A: K B : L
+After swap A: L B : K
+*/
+#endif
 /*Example 3*/
-// /*
-// Templates in C++ allow us to write generic and reusable code. 
-// They enable functions and classes to operate with different data types 
-// without rewriting code for each type.
-// syntax : template <typename A, typename B, ...>
-
-// */
+/*
+Templates in C++ allow us to write generic and reusable code. 
+They enable functions and classes to operate with different data types 
+without rewriting code for each type.
+syntax : template <typename A, typename B, ...>
+*/
 #include<iostream>
 using namespace std; 
 template <class T>

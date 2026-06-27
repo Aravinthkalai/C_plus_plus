@@ -9,7 +9,7 @@ using namespace std;
 shape is main base class, if all other classes uses
 this base class then it is called hierarchical inheritance 
 
-next level: rectange, circle, square are the base class
+next level: rectangle, circle, square are the base class
 see picture from more understanding
 
 */

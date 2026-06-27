@@ -6,7 +6,7 @@
 #define createString(s) #s //#s will convert anything to string type
 /*Token pasting operator ## which binds two strings and checks for 
 the available tokens like var, funtion if it is available 
-it will point to the tokken so we will get 123 see example*/
+it will point to the token so we will get 123 see example*/
 #define ConCadString(a, b) a##b 
 
 using namespace std;

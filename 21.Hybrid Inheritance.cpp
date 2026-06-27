@@ -1,13 +1,13 @@
 /*
-Hybrid inheritance ce
+Hybrid inheritance
 Hybrid inheritance is usually a combination of more than one type of inheritance.
 */
 
 #include<iostream>
 using namespace std;
 /*grandfather and father are combined together it is single inheritance 
-mother is seperate class
-son is accessing both mother and father since father alreay having 
+mother is separate class
+son is accessing both mother and father since father already having 
 the property of grandfather, so father and grandfather called single 
 inheritance and combined all together called hybrid inheritance
 */

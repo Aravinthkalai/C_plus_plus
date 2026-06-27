@@ -1,5 +1,5 @@
-/*Example 2*/
-/*Private access specificier
+/*Example 1*/
+/*Private access specifier
 The variables and functions defined inside the 
 private are only accessibly by within the class members
 it is restricted to access from outside of class*/

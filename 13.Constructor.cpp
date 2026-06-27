@@ -1,10 +1,10 @@
-/*Example 2*/
+/*Example 1*/
 /* Default Constructor
 Constructor is a member function it has a same name as class name 
 this is used to initialize the class members during the object
 creation, this function will automatically executed whenever the 
 new object is created for a class and it should be written always 
-in public access specififer
+in public access specifier
 */
 #include<iostream>
 using namespace std; 

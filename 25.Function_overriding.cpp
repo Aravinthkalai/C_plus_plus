@@ -1,7 +1,7 @@
 /*
 Function overriding
 Example 1
-Using function overridding we can redefine
+Using function overriding we can redefine
 a existing function in base class 
 means compiler will overwrite the add()
 

@@ -2,7 +2,7 @@
 Operator overloading
 In C++, when you overload an operator as a member function, the object on the left side 
 of the operator (c1) is the calling object (this) (means if we use this-> or
-whithout this-> also we will always get c1 contents) and the object on the right side (c2) is always a 
+without this-> also we will always get c1 contents) and the object on the right side (c2) is always a 
 parameter to the function.
 
 */

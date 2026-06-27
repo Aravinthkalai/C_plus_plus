@@ -1,4 +1,4 @@
-/* Staic variable and functions
+/* Static variable and functions
 Static function can only modify(read/write) static variables meaning that it can't 
 modify class member variables
 Static variables are not limited to static functions 
@@ -39,7 +39,7 @@ class student
             return count;
         }
 };
-/*we can't initialize static varaiable inside class 
+/*we can't initialize static variable inside class 
 it should be initialized out side of class like below */
 int student::count=0;
 int main()

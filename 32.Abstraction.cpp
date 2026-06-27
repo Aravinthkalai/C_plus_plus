@@ -38,7 +38,7 @@ int main()
 /* The below line will through error since we can't create object for 
    a abstract class, if one pure virtual function is present inside the
    class then it is called abstract class, so we can only create and access 
-   everthing inside base class via derived class
+   everything inside base class via derived class
 */
   //  BaseClass b; // error
 

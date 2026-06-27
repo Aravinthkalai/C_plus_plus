@@ -1,10 +1,10 @@
 /*Example 1*/
-/* Destrctor it is an instance member function which is called 
-automatically whenever the object is going to destory 
+/* Destructor it is an instance member function which is called 
+automatically whenever the object is going to destroy 
 this is final function call executed at end of the program 
 to cleanup the memory
 destructor also have the same name as class name but ~ symbol 
-need to add before the descructor function so we know it is a
+need to add before the destructor function so we know it is a
 destructor function.
 */
 #include<iostream>

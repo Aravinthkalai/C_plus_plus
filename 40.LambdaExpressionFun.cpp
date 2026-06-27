@@ -79,7 +79,8 @@ int main()
     return 0;
 }
 /*Output
-Total : 5
+x = 10
+y = 15
 */
 
 /*

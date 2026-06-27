@@ -1,5 +1,6 @@
-/*Example 2*/
-/*Class syntax
+/*Example 1*/
+/*Class syntax*/
+#if 0
 class class_name
 {
     private:
@@ -9,11 +10,12 @@ class class_name
     protected:
         
 };
-
+#endif
+/*
 class is like factory object is like a product
-factory can produce n numeber of idential products
+factory can produce n number of identical products
 similary using class it is possible to create n number
-of idential objects 
+of identical objects 
 Products are used by different customers
 objects are used by different applications
 */
@@ -48,7 +50,7 @@ int main()
     //o.radius = 20;
     cout<<"Area of circle is : "<<o.area()<<endl;
     /*since radius variable is already updated above no need to pass 
-    radius again beacuse the variable radius behave like a static variable
+    radius again because the variable radius behave like a static variable
     once it is updated inside the class then it will retain the value */
     cout<<"circumference of circle : "<<o.circumference()<<endl;
 

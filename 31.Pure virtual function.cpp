@@ -1,11 +1,12 @@
 /*Virtual function */
     /*
         if function prototype is assigned with 0 then it is called
-    pure virtual function meaning that user must define this function
-    in any of the derived class this prevents programmers to forgot
-    the function definition
-        if class contains alleast one virtual function then it is called
-        abstrct class
+        pure virtual function meaning that user must define this function
+        in any of the derived class this prevents programmers to forgot
+        the function definition
+        
+        if class contains aleast one virtual function then it is called
+        abstract class
     */
 #include<iostream>
 using namespace std; 

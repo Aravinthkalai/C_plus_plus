@@ -1,7 +1,7 @@
 /*
 Single Inheritance
 Multiple Inheritance
-Multiple inheritance is a type of inheritance 
+Multi level inheritance is a type of inheritance 
 in which a class derives from more than one classes. 
 */
 #include<iostream>
@@ -24,9 +24,9 @@ class mother
             cout<<"Have 1kg gold "<<endl;
         }
 };
-/*son having a all the public properites of father and 
-nother so son can access house(), gold() directly
-syntax class class_name: public deriverd_class_name, public deriverd_class_name2*/
+/*son having a all the public properties of father and 
+mother so son can access house(), gold() directly
+syntax class class_name: public derived_class_name, public derived_class_name2*/
 class son:public father, public mother
 {
     public:

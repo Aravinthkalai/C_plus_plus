@@ -1,45 +1,46 @@
-// /*Exception handling
+#if 0
+/*Exception handling
 
-// */
-// #include<iostream>
+*/
+#include<iostream>
 
-// using namespace std;
+using namespace std;
 
 
-// int main()
-// {
-//     int a=0,b=0,c;
-//     cout<<"Enter A : "<<endl;
-//     cin>>a;
-//     cout<<"Enter B : "<<endl;
-//     cin>>b;
-//     try
-//     {
-//         if(b==0)
-//         {
-//             //throw -1;
-//            //throw 10.21;
-//              throw string("-1");
-//         }
-//         c = a/b;
-//         cout<<"Div : "<<c<<endl;
-//     }
-//     //catch(int a)
-//  //   catch(double a)
-//     catch(string a)
-//     {
-//         cout<<"Error No: "<<a<<" can't divide by zero"<<endl;
-//     }
-//     return 0;
-// }
-// /*Output
-// Enter A : 
-// 25
-// Enter B : 
-// 0
-// Error No: -1 can't divide by zero
-// */
-
+int main()
+{
+    int a=0,b=0,c;
+    cout<<"Enter A : "<<endl;
+    cin>>a;
+    cout<<"Enter B : "<<endl;
+    cin>>b;
+    try
+    {
+        if(b==0)
+        {
+            //throw -1;
+           //throw 10.21;
+             throw string("-1");
+        }
+        c = a/b;
+        cout<<"Div : "<<c<<endl;
+    }
+    //catch(int a)
+ //   catch(double a)
+    catch(string a)
+    {
+        cout<<"Error No: "<<a<<" can't divide by zero"<<endl;
+    }
+    return 0;
+}
+/*Output
+Enter A : 
+25
+Enter B : 
+0
+Error No: -1 can't divide by zero
+*/
+#endif
 /*Exception handling
 
 */

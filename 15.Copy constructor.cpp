@@ -1,6 +1,6 @@
 /*Example 1*/
 /* copy Constructor
-instead of passing variable as paramerter if we pass a object as paramter then
+instead of passing variable as parameter if we pass a object as parameter then
 it is called copy constructor 
 */
 #include<iostream>

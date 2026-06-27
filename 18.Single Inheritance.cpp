@@ -1,6 +1,7 @@
 /*
 Single Inheritance
-In single inheritance, a class derives from one base class only. This means that there is only one subclass that is derived from one superclass.
+In single inheritance, a class derives from one base class only. 
+This means that there is only one subclass that is derived from one superclass.
 
 Class A   -- Base Class/Parent Class / Super Class
   |
@@ -17,9 +18,10 @@ class father
             cout<<"Have own 2BHK House."<<endl;
         }
 };
-/*son having a all the public properites of father so 
+/*son having a all the public properties of father so 
 son can access house() directly
-syntax class class_name:deriverd_class_name*/
+syntax class class_name:derived_class_name
+*/
 class son:public father
 {
     public:

@@ -1,5 +1,5 @@
 /*Example 2*/
-/*Public access specificier
+/*Public access specifier
 The variables and functions defined inside the 
 public are directly accessibly from anyware from the program
 without any restrictions*/

@@ -1,4 +1,4 @@
-/*Example 2*/
+/*Example 1*/
 /*Scope resolution operator
 The scope resolution operator is used to access identifiers, 
 such as variable names and function names, defined in another scope from the current scope.*/
@@ -23,7 +23,7 @@ public:
     }
 };
 /*Using scope resolution operator we can write the function outside of class
-but function declarion is manadory inside the class
+but function declaration is mandatory inside the class
 */
 void student::display()
 {

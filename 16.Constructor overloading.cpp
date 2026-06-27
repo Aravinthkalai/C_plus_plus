@@ -1,7 +1,7 @@
 /*Example 1*/
 /* constructor overloading
 It is same as function overloading based on the 
-available paramter and data type it will be called while 
+available parameter and data type it will be called while 
 performing object creations\
 */
 #include<iostream>

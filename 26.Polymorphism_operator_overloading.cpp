@@ -2,7 +2,7 @@
 Polymorphism
 Example 1 
 Operator overloading
-Using function overridding we can redefine
+Using function overriding we can redefine
 a existing function in base class
 syntax:
 returnType operator symbol(parameters) { 

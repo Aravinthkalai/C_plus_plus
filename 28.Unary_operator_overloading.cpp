@@ -1,43 +1,44 @@
-// /*
-// Unary Operator overloading
+#if 0
+/*
+Unary Operator overloading
 
-// */
+*/
  
-// #include<iostream>
-// using namespace std; 
+#include<iostream>
+using namespace std; 
  
-// class box
-// {
-// private:
-//     int x;
-// public:
-//     box()
-//     {
-//         x=0;
-//     }
-//     box(int a )
-//     {
-//         x=a;
-//     }
-//     void print()
-//     {
-//         cout<<"X :" <<x<<endl;
-//     }
-// };
+class box
+{
+private:
+    int x;
+public:
+    box()
+    {
+        x=0;
+    }
+    box(int a )
+    {
+        x=a;
+    }
+    void print()
+    {
+        cout<<"X :" <<x<<endl;
+    }
+};
  
-// //Driver code 
-// int main() { 
-//     box o;
-//     o.print();
-//     box o1(20);
-//     o1.print();
-//     return 0; 
-// }
-// /*Output
-// X :0
-// X :20
-// */
-
+//Driver code 
+int main() { 
+    box o;
+    o.print();
+    box o1(20);
+    o1.print();
+    return 0; 
+}
+/*Output
+X :0
+X :20
+*/
+#endif
 /*
 Unary Operator overloading
 
@@ -68,7 +69,7 @@ public:
         cout<<"Executed pre increment"<<endl;
         x++;
     }
-    void operator ++(int) //if parameter is mentii=oned 
+    void operator ++(int) //if parameter is mentioned 
     {
         cout<<"Executed post increment"<<endl;
         x++;
